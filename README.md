@@ -2,7 +2,7 @@
 
 Founder of [OrchestrationAI.com](https://orchestrationai.com).
 
-My research explores mathematics, AI-assisted reasoning, and formal verification with Lean. I work on problems in additive number theory and Erdős problems, with selected papers and proof materials available through their publication records.
+My research spans mathematics, economics and finance, and physics. I use AI-assisted reasoning and Lean to explore problems and formally verify selected results. My mathematical work includes additive number theory and Erdős problems.
 
 ## Background
 
@@ -12,6 +12,12 @@ My research explores mathematics, AI-assisted reasoning, and formal verification
 - Formerly at McKinsey & Company
 
 ## Research
+
+- [Mathematics](https://github.com/OrchestrationAI/mathematics)
+- [Economics and Finance](https://github.com/OrchestrationAI/economics-and-finance)
+- [Physics](https://github.com/OrchestrationAI/physics)
+
+## Profiles and publications
 
 - [Zenodo research profile](https://zenodo.org/search?q=creators.name%3A%22Hong%2C%20Chong-Min%22)
 - [Academia.edu profile](https://independent.academia.edu/HongCM)
