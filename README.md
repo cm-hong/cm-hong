@@ -13,9 +13,17 @@ My research spans mathematics, economics and finance, and physics. I use AI-assi
 
 ## Research
 
-- [Mathematics](https://github.com/OrchestrationAI/mathematics)
-- [Economics and Finance](https://github.com/OrchestrationAI/economics-and-finance)
-- [Physics](https://github.com/OrchestrationAI/physics)
+### [Mathematics](https://github.com/OrchestrationAI/mathematics)
+
+Erdős problems, additive number theory and formally verified proofs in Lean.
+
+### [Economics and Finance](https://github.com/OrchestrationAI/economics-and-finance)
+
+Two papers on the St. Petersburg paradox, collateral and valuation under uncertainty.
+
+### [Physics](https://github.com/OrchestrationAI/physics)
+
+Mathematical physics and the verification of calculations in published research.
 
 ## Profiles and publications
 
